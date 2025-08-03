@@ -1,0 +1,47 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: Arial, sans-serif;
+  background: url("https://j.top4top.io/p_3468nai4p1.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background: rgba(15, 15, 15, 0.85);
+  padding: 30px 20px 60px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+}
+.input {
+  display:block; width:100%;
+  margin:15px 0; padding:10px;
+  background:#1e1e1e; border:1px solid #333;
+  border-radius:6px; color:white; font-size:16px;
+}
+button {
+  padding:10px 20px; margin:10px 5px;
+  background:#2b3f5c; color:white; font-weight:bold;
+  border:none; border-radius:6px;
+  cursor:pointer; transition:0.2s;
+}
+button:hover { background:#3f3f3f; }
+.hidden { display:none; }
+.logout-btn {
+  position:fixed; top:15px; right:15px;
+}
+.bottom-links {
+  position:fixed; bottom:20px; left:50%;
+  transform:translateX(-50%);
+  display:flex; gap:10px;
+}
+.marquee-wrapper {
+  margin-top:15px;
+  font-size:14px; font-weight:bold; color:#ddd;
+}

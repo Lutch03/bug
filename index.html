@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>XZET Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="loginPage">
+  <h2>🔐 Login ke XZET</h2>
+  <input id="username" class="input" type="text" placeholder="Username" />
+  <input id="password" class="input" type="password" placeholder="Password" />
+  <button onclick="login()">Login</button>
+  <p id="errorMsg" style="color:red; margin-top:10px;"></p>
+</div>
+
+<div class="container hidden" id="menuPage">
+  <h2>💥 Menu Bug WhatsApp</h2>
+  <input id="target" class="input" type="text" placeholder="Masukkan nomor target 62xxxx" />
+  <button onclick="sendBug('ios')">Crash iPhone</button>
+  <button onclick="sendBug('andros')">Crash Android</button>
+  <div class="marquee-wrapper">
+    <marquee behavior="scroll" direction="left" scrollamount="4">
+      Thanks To : BancetMyself - And My God - And My Family
+    </marquee>
+  </div>
+</div>
+
+<div class="logout-btn hidden" id="logoutBtn">
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="bottom-links hidden" id="bottomLinks">
+  <a href="https://t.me/BancetMyself" target="_blank"><button>👑 Owner</button></a>
+  <a href="https://t.me/SecretMInformation" target="_blank"><button>📣 Channel</button></a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
